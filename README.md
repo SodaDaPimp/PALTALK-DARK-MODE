@@ -4,7 +4,7 @@ Copyright (c) 2026 SodaDaPimp. All rights reserved.
 
 ## DOWNLOAD
 
-**[Paltalk Dark Mode.zip](Paltalk%20Dark%20Mode.zip)** - version 1.5.4, for Windows 10 / 11 (64 bit).
+**[Paltalk Dark Mode.zip](Paltalk%20Dark%20Mode.zip)** - version 1.5.5, for Windows 10 / 11 (64 bit).
 Click it, choose "Download raw file", unpack the zip and start the program.
 
 ## SCREENSHOTS
@@ -35,15 +35,15 @@ Taken with version 1.5.4 in a demo window with example names.
 
 ![The banner at the top of a room in all 11 colours](banner-all-colours.png)
 
-## WHAT'S NEW IN 1.5.4
+## WHAT'S NEW IN 1.5.5
 
-- **Title bar buttons:** no more white next to or behind the neon symbols. The buttons light up in
-  your colour when you point at them.
-- **The microphone button** next to the message box can be seen again, with a neon icon and frame,
-  also while it is switched off.
-- **Private messages and the messenger:** the name and "Online" at the top glow in your colour.
-- **Turning Dark Mode off** brings back the little person and the thin line in the empty webcam
-  boxes.
+- **Fixed: Paltalk could crash** after a while, above all with webcams open.
+- **Uses much less memory** while webcams are open.
+- **The "..." button next to a message** shows its three dots again. The dots and the frame are
+  neon in your colour.
+- **The green and orange level badges** keep their own colours. They could turn pale, with a number
+  that was hard to read.
+- **Dark webcam pictures** are never recoloured any more.
 - **After updating, restart Paltalk once.**
 
 ## WHAT IT DOES
@@ -175,6 +175,17 @@ send the new hook log (it then also shows timings).
   do with, Paltalk.
 
 ## OLDER VERSIONS
+
+### WHAT WAS NEW IN 1.5.4
+
+- **Title bar buttons:** no more white next to or behind the neon symbols. The buttons light up in
+  your colour when you point at them.
+- **The microphone button** next to the message box can be seen again, with a neon icon and frame,
+  also while it is switched off.
+- **Private messages and the messenger:** the name and "Online" at the top glow in your colour.
+- **Turning Dark Mode off** brings back the little person and the thin line in the empty webcam
+  boxes.
+- **After updating, restart Paltalk once.**
 
 ### WHAT WAS NEW IN 1.5.3
 
